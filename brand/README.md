@@ -13,6 +13,7 @@ Each avatar is 1024 x 1024 px; the symbol fills 92% of the round crop.
 
 | Banner | Use on |
 | --- | --- |
+| `nexus-facebook-cover-ring.png` | Facebook Page cover (1640 x 924): on phones the profile picture sits inside the circuit ring |
 | `nexus-facebook-cover-green.png` | Facebook Page cover, all-green logo on Deep Space (851 x 315) |
 | `nexus-facebook-cover.png` | Facebook Page cover, full-color reversed (851 x 315) |
 | `nexus-discord-banner-green.png` | Discord server banner, all-green logo on Deep Space (960 x 540) |
