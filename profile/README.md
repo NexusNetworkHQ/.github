@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/NexusNetworkHQ/.github/raw/main/profile/banner.png" alt="Nexus Network logo on Deep Space with green circuit traces" width="100%">
+  <img src="https://github.com/NexusNetworkHQ/.github/raw/main/profile/banner.png" alt="Nexus Network HQ: Nexus Bots meeting around a council table" width="100%">
 </p>
 
 # Nexus Network
