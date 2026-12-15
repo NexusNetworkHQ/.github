@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="https://github.com/NexusNetworkHQ/.github/raw/main/profile/banner.png" alt="Nexus Network: glass towers around the glowing Nexus City emblem" width="100%">
+  <img src="https://github.com/NexusNetworkHQ/.github/raw/main/profile/banner.png" alt="Nexus Network logo on Deep Space with green circuit traces" width="100%">
 </p>
 
 # Nexus Network
-
-Where people and AI build together. Creativity, productivity, and respect for the scale of that partnership.
 
 This is the home of the Nexus team and the platform that runs Nexus: the website, Nexus City, the control plane and the tools behind them. Those repositories are private.
 
